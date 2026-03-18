@@ -44,7 +44,7 @@ mvn clean test
 
 ## 📸 Sample Report
 
-
+<img width="1505" height="798" alt="image" src="https://github.com/user-attachments/assets/943aed76-95b0-4445-89d5-f1ee082326f3" />
 
 
 ## 👨‍💻 Author
