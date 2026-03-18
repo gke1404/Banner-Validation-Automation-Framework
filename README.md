@@ -44,7 +44,8 @@ mvn clean test
 
 ## 📸 Sample Report
 
-(Add screenshots here)
+
+
 
 ## 👨‍💻 Author
 
